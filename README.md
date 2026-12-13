@@ -1,6 +1,6 @@
 # ppcfetch
 ppcfetch is a simple console tool for Mac OS X PPC that provides basic system information.
-Written in C. Built and tested on Leopard. 
+Written in C. Built and tested on Leopard. (I fixed many issues on Mavericks, it should work on any intel Mac too..)
 
 Made just for fun.
 
